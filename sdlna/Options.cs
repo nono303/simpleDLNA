@@ -188,7 +188,7 @@ namespace NMaier.SimpleDlna
       var appender = new ConsoleAppender();
       var layout = new PatternLayout
       {
-        ConversionPattern = "%date{yyyy-MM-dd HH:mm:ss.fff} %-20.20logger{1} - %message%newline%exception"
+        ConversionPattern = "%date{yyyy-MM-dd HH:mm:ss.fff} %-6level %-11.11logger{1} %message%newline%exception"
       };
       layout.ActivateOptions();
       appender.Layout = layout;
