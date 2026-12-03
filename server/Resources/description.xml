@@ -15,7 +15,7 @@
     <manufacturerURL>https://github.com/nono303/simpleDLNA/</manufacturerURL>
     <modelName>sdlna Media Server</modelName>
     <modelDescription>Forked from tn123.org</modelDescription>
-    <modelNumber>2.0.0</modelNumber>
+    <modelNumber>2.1.5</modelNumber>
     <modelURL>https://github.com/nono303/simpleDLNA/</modelURL>
     <serialNumber></serialNumber>
     <sec:ProductCap>smi,DCM10,getMediaInfo.sec,getCaptionInfo.sec</sec:ProductCap>

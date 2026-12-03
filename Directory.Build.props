@@ -32,7 +32,7 @@
          InformationalVersion are all derived from it by the SDK, so the release
          workflow only has to override this one property
          (-p:VersionPrefix=x.y.z). -->
-    <VersionPrefix>2.0.0</VersionPrefix>
+    <VersionPrefix>2.1.5</VersionPrefix>
     <!-- Keep InformationalVersion free of the trailing +<commit sha> the SDK
          would otherwise append; it is surfaced to clients via
          ProductInformation.ProductVersion. -->
