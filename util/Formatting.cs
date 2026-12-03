@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Globalization;
 using System.Runtime.InteropServices;
 using System.Text.RegularExpressions;
@@ -98,6 +98,7 @@ namespace NMaier.SimpleDlna.Utilities
         throw new ArgumentNullException(nameof(name));
       }
 	  return name;
+      /*
       var san = trimmore.Replace(
         sanitizer.Replace(name, string.Empty),
         string.Empty).Trim();
@@ -114,6 +115,7 @@ namespace NMaier.SimpleDlna.Utilities
         throw new ArgumentNullException(nameof(name));
       }
 	  return name;
+      /*
       if (!name.Contains(" ")) {
         name = name.Replace('_', ' ');
         if (!name.Contains(" ")) {
