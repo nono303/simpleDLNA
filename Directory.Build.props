@@ -1,5 +1,10 @@
 <Project>
 
+
+  <PropertyGroup>
+    <NoWarn>$(NoWarn);NU1902;NU1903</NoWarn>
+  </PropertyGroup>
+
   <!--
     Shared settings for every project in the repository.
     Replaces the per-project boilerplate of the old non-SDK csproj files and
