@@ -300,6 +300,11 @@ namespace NMaier.SimpleDlna
                 server.InfoFormat(
                   "Mounting FileServer for {0} ({1})",
                   options.Directories[0], options.Directories.Length);
+                if (!options.Rescanning) {
+                  server.InfoFormat("Rescanning disabled");
+                } else {
+                  server.InfoFormat("Rescanning enabled");
+                }
                 var fs = SetupFileServer(options, types, options.Directories);
                 fileServers.Add(fs);
                 friendlyName = fs.FriendlyName;
