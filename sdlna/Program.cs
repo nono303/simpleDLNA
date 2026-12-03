@@ -308,11 +308,6 @@ namespace NMaier.SimpleDlna
                   "{0} ({1}) mounted",
                   options.Directories[0], options.Directories.Length);
               }
-              if (!options.Rescanning) {
-                server.InfoFormat("Rescanning disabled");
-              } else {
-                server.InfoFormat("Rescanning enabled");
-              }
               SetTitle($"{friendlyName} - running ...");
 
               Run(server);
@@ -488,6 +483,11 @@ namespace NMaier.SimpleDlna
           foreach (var server in config.Servers) {
             try {
               httpServer.InfoFormat("Mounting server {0}", server.Name);
+              if (!options.Rescanning) {
+                httpServer.InfoFormat("Rescanning disabled");
+              } else {
+                httpServer.InfoFormat("Rescanning enabled");
+              }
               var fs = SetupConfiguredServer(server, cacheFile, options.Rescanning, httpServer);
               fileServers.Add(fs);
               httpServer.RegisterMediaServer(fs);
