@@ -94,7 +94,7 @@ namespace NMaier.SimpleDlna.Server
       }
       if (path.StartsWith("file/", StringComparison.Ordinal)) {
         var id = path.Split('/')[1];
-        InfoFormat("Serving file {0}", id);
+        InfoFormat("{0}", request.RemoteEndpoint.Address + " : " + item.Path);
         var item = GetItem(id) as IMediaResource;
         return new ItemResponse(Prefix, request, item);
       }
@@ -119,7 +119,7 @@ namespace NMaier.SimpleDlna.Server
       }
       if (path.StartsWith("subtitle/", StringComparison.Ordinal)) {
         var id = path.Split('/')[1];
-        InfoFormat("Serving subtitle {0}", id);
+        InfoFormat("{0}", request.RemoteEndpoint.Address + " : " + item.Subtitle.Path);
         var item = GetItem(id) as IMetaVideoItem;
         if (item == null) {
           throw new HttpStatusException(HttpCode.NotFound);
